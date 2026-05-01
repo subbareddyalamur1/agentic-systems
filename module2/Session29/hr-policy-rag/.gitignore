@@ -1,0 +1,5 @@
+venv/
+chroma_hr_policy_db/
+.env
+__pycache__/
+*.pyc
